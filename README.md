@@ -1,9 +1,9 @@
 - 👋 Hi, I’m @kemeku123
-- 👀 I’m interested in programming and hacking, other hobbies are reading, playing instruments etc.
+- 👀 I’m interested in programming and hacking, other hobbies are politics, playing instruments etc.
 - 🌱 I’m currently learning progamming and hacking in general, nothing in particular
 - 💞️ I’m looking to collaborate on nothing :)
 - 📫 How to reach me: Instagram
-- 😄 Pronouns: sher/her
+- 😄 Pronouns: she/her
 - ⚡ Fun fact: I hate cheese and pop music (unpopular opinion, I know)
 
 <!---
